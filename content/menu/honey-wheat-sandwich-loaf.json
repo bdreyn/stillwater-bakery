@@ -2,7 +2,8 @@
   "name": "Sugar-Free Cinnamon Roll",
   "description": "Our classic, soft cinnamon without the added sugar. Comes in a pack of 4.",
   "category": "Seasonal Menu",
-  "price": 20,
+  "price": 24,
   "imageUrl": "/images/uploads/IMG_7436.JPEG",
+  "featured": true,
   "order": 20
 }
