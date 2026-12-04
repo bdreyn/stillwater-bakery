@@ -1,0 +1,9 @@
+{
+  "name": "Bacon Cheddar Scone",
+  "description": "Savory, flakey scone filled with sharp cheddar cheese, crispy bacon, and  dried chives. Comes in a pack of 4.",
+  "category": "Seasonal Menu",
+  "price": 20,
+  "imageUrl": "/images/uploads/image1 (5).jpeg",
+  "featured": true,
+  "order": 100
+}
