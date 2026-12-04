@@ -1,0 +1,9 @@
+{
+  "name": "Iced Gingerbread Muffins",
+  "description": "Spied gingerbread muffin made with brown sugar and molasses, finished with a sweet vanilla glaze. Comes in a pack of 6.",
+  "category": "Seasonal Menu",
+  "price": 24,
+  "imageUrl": "/images/uploads/image4 (1).jpeg",
+  "featured": true,
+  "order": 100
+}
