@@ -1,0 +1,9 @@
+{
+  "name": "Peppermint Bark Brownie",
+  "description": "Rich chocolate brownie, layered with creamy peppermint frosting, smooth ganache, and crushed peppermint candies sprinkled on top. Comes in a pack of 6.",
+  "category": "Seasonal Menu",
+  "price": 30,
+  "imageUrl": "/images/uploads/image2 (4).jpeg",
+  "featured": true,
+  "order": 100
+}
