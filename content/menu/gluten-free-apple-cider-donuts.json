@@ -1,0 +1,9 @@
+{
+  "name": "Gluten-Free Apple Cider Donuts",
+  "description": "A soft gluten-free donut made with apple cider, coated with cinnamon sugar. Comes in a pack of 6.",
+  "category": "Gluten-Free Items",
+  "price": 36,
+  "imageUrl": "/images/uploads/image3 (1).jpeg",
+  "featured": true,
+  "order": 100
+}
