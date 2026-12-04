@@ -1,8 +1,9 @@
 {
-  "name": "Peanut Butter Brownie",
+  "name": "Peanut Butter Brownies",
   "description": "Rich chocolate brownies swirled with creamy peanut butter. Comes in a pack of 6.",
   "category": "Brownies",
   "price": 24,
   "imageUrl": "/images/uploads/IMG_7745.JPEG",
+  "featured": true,
   "order": 80
 }
