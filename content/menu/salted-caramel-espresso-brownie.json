@@ -1,8 +1,8 @@
 {
   "name": "Salted Caramel Espresso Brownie",
   "description": "A fudgey brownie infused with espresso and layered with salted caramel. Comes in a pack of 6.",
-  "category": "Seasonal Menu",
-  "price": 24,
+  "category": "Brownies",
+  "price": 30,
   "imageUrl": "/images/uploads/image0 (1).jpeg",
   "featured": true,
   "order": 100
