@@ -1,0 +1,9 @@
+{
+  "name": "Gluten Free Sandwich Loaf",
+  "description": "Soft, sliceable, and baked fresh to order. Our gluten-free sandwich bread is crafted to hold together without falling apart. Full-sized slices mean real sandwiches are officially back on the menu.",
+  "category": "Gluten Free Items",
+  "price": 10,
+  "imageUrl": "/images/uploads/image0 (4).png",
+  "featured": true,
+  "order": 100
+}
