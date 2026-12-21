@@ -1,0 +1,9 @@
+{
+  "name": "Paw-kin Dog Treats",
+  "description": "The perfect gift for your furry friend! Made with Pumpkin Puree, Unsalted Peanut Butter, and Oat Flour. Contains 35-40 treats per bag.",
+  "category": "Dog Treats",
+  "price": 6,
+  "imageUrl": "/images/uploads/image1 (1).png",
+  "featured": true,
+  "order": 100
+}
